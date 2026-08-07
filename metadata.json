@@ -1,0 +1,6 @@
+{
+  "name": "FEDA Centre de Formation",
+  "description": "Centre des Langues et Formation Professionnelle à Berrechid, Maroc. Formations certifiantes, langues étrangères et compétences informatiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
